@@ -121,7 +121,7 @@ export function downloadBrandedQrPng(config, qrCanvas, showToast) {
 
   ctx.fillStyle = '#E2E8F0';
   ctx.font = '500 14px "Plus Jakarta Sans", sans-serif';
-  ctx.fillText('General Insurance Consultant • 40+ Years Experience', size / 2, 134);
+  ctx.fillText('Insurance Consultant • 40+ Years Experience', size / 2, 134);
 
   // White QR Card
   const boxSize = 400;
@@ -275,7 +275,7 @@ export async function generateVisitingCardPng(config, qrCanvas, showToast) {
 
   ctx.fillStyle = '#FCD34D';
   ctx.font = '600 15.5px "Plus Jakarta Sans", sans-serif';
-  ctx.fillText('Founder • General Insurance Consultancy (40+ Yrs Exp)', textX, 214);
+  ctx.fillText('Founder • Insurance Consultant (40+ Yrs Exp)', textX, 214);
 
   // Gold Accent Line
   const lineGrad = ctx.createLinearGradient(textX, 232, textX + 490, 232);

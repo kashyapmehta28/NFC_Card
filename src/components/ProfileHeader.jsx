@@ -13,7 +13,7 @@ export default function ProfileHeader({
         <a href={config.companyWebsite} target="_blank" rel="noopener noreferrer">
           <img
             src={config.logoUrl}
-            alt="Secure With Mehta - General Insurance Consultancy"
+            alt="Secure With Mehta - Insurance Consultancy"
             className="client-brand-logo-img"
           />
         </a>

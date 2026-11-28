@@ -52,7 +52,7 @@ export default function TabPanels({
       return;
     }
     const target = digits.length === 10 ? `91${digits}` : digits;
-    const msg = `Connect with *${config.fullName}* (${config.company} - General Insurance Consultant, 40+ Years Experience):\n${config.cardWebsite}`;
+    const msg = `Connect with *${config.fullName}* (${config.company} - Insurance Consultant, 40+ Years Experience):\n${config.cardWebsite}`;
     window.open(`https://wa.me/${target}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     setForwardPhone('');
     showToast('Opening WhatsApp to forward card...');
@@ -64,7 +64,8 @@ export default function TabPanels({
         <section className="tab-panel" id="tab-consult">
           <h2 className="tab-section-title">Book a Consultation</h2>
           <p className="tab-section-desc">
-            Connect directly with {config.fullName} for unbiased General Insurance guidance.
+            Connect directly with {config.fullName} for unbiased Insurance guidance across Life,
+            Health, Motor &amp; Commercial cover.
           </p>
 
           <div className="consultation-card-wrap">
@@ -228,12 +229,12 @@ export default function TabPanels({
             <span className="about-header-tag">40+ Years Legacy</span>
             <h3 className="about-title">{config.fullName}</h3>
             <p className="about-subtitle">
-              Principal General Insurance Consultant &amp; Founder • {config.company}
+              Principal Insurance Consultant &amp; Founder • {config.company}
             </p>
 
             <p className="about-paragraph">
               <strong>{config.company}</strong> ({config.formerName}), led by{' '}
-              <strong>{config.fullName}</strong>, is an experienced general insurance consultancy
+              <strong>{config.fullName}</strong>, is an experienced insurance consultancy
               in Mumbai with over <strong>40 years of industry experience</strong>. We help
               individuals, families, and businesses make informed protection decisions through
               personalized guidance and dedicated claim support.
@@ -255,7 +256,7 @@ export default function TabPanels({
         <section className="tab-panel" id="tab-services">
           <h2 className="tab-section-title">Insurance Solutions</h2>
           <p className="tab-section-desc">
-            38+ specialized general insurance lines. Tap any category to explore.
+            38+ specialized insurance lines (Life, Health, Motor, Commercial &amp; more). Tap any category to explore.
           </p>
 
           <div className="services-container">
@@ -368,7 +369,7 @@ export default function TabPanels({
 
           <p className="disclaimer-note">
             <strong>Advisory Notice:</strong> Secure With Mehta provides advisory and facilitation
-            for General Insurance products in accordance with applicable IRDAI guidelines. Claim
+            for all Insurance products in accordance with applicable IRDAI guidelines. Claim
             settlements are determined by the respective insurer per policy terms.
           </p>
         </section>

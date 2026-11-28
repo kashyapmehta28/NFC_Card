@@ -3,7 +3,7 @@ import React from 'react';
 export default function ShareModal({ isOpen, onClose, config, onCopyLink }) {
   if (!isOpen) return null;
 
-  const shareText = `Connect with ${config.fullName} (${config.company} - General Insurance Consultant): ${config.cardWebsite}`;
+  const shareText = `Connect with ${config.fullName} (${config.company} - Insurance Consultant): ${config.cardWebsite}`;
 
   return (
     <div className="share-modal-overlay" onClick={onClose} role="dialog" aria-modal="true">

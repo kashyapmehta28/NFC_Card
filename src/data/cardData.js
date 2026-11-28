@@ -3,8 +3,8 @@ export const CARD_CONFIG = {
   firstName: 'Kashyap',
   lastName: 'Mehta',
   title: 'Founder',
-  professionalBadge: 'General Insurance Consultant',
-  vcardTitle: 'Principal General Insurance Consultant & Founder | 40+ Years Experience',
+  professionalBadge: 'Insurance Consultant',
+  vcardTitle: 'Principal Insurance Consultant & Founder | 40+ Years Experience',
   company: 'Secure With Mehta',
   formerName: 'Formerly Mehta Associates',
   quote: 'Protection for What Matters. Guidance You Can Trust.',
@@ -49,8 +49,8 @@ export const CONSULT_AREAS = [
 ];
 
 export const ABOUT_HIGHLIGHTS = [
-  '40+ years of trusted general insurance advisory heritage (formerly Mehta Associates).',
-  'Pure, conflict-free General Insurance guidance — no mutual funds, loans, or non-insurance schemes.',
+  '40+ years of trusted insurance advisory heritage (formerly Mehta Associates).',
+  'Pure, conflict-free Insurance guidance — covering Life, Health, Motor, Commercial & all protection needs.',
   'Independent policy audit of fine print, sub-limits, exclusions, and sum insured adequacy.',
   'End-to-end claim support with surveyor coordination, cashless garage/hospital networks, and insurer follow-ups.',
 ];
@@ -161,7 +161,7 @@ export const IMPACT_STATS = [
   { value: '40+', label: 'Years of Industry Experience (Since Mehta Associates)' },
   { value: '2,000+', label: 'Happy Clients & Families Protected' },
   { value: '99%', label: 'Claim Settlement Track Record' },
-  { value: '38+', label: 'Specialized General Insurance Lines' },
+  { value: '38+', label: 'Specialized Insurance Lines (Life, Health & More)' },
   { value: '4.9 ★', label: 'Client Satisfaction Rating (2,000+ Reviews)' },
 ];
 
@@ -183,7 +183,7 @@ export const TRUST_RECOGNITIONS = [
   },
   {
     title: 'Conflict-Free Advisory',
-    detail: 'Exclusively General Insurance consultancy — zero non-insurance cross-selling.',
+    detail: 'Comprehensive Insurance consultancy — Life, Health, Motor, Commercial & zero non-insurance cross-selling.',
     icon: 'ri-shield-star-line',
   },
 ];
