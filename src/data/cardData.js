@@ -30,22 +30,12 @@ export const CARD_CONFIG = {
 };
 
 export const TABS = [
-  { id: 'tab-consult', label: 'Consult', icon: 'ri-mail-send-line' },
   { id: 'tab-qr', label: 'QR Code', icon: 'ri-qr-code-line' },
   { id: 'tab-about', label: 'About', icon: 'ri-user-star-line' },
   { id: 'tab-services', label: 'Services', icon: 'ri-briefcase-line' },
   { id: 'tab-coverage', label: 'Coverage', icon: 'ri-map-pin-line' },
   { id: 'tab-impact', label: 'Impact', icon: 'ri-line-chart-line' },
   { id: 'tab-trust', label: 'Trust', icon: 'ri-award-line' },
-];
-
-export const CONSULT_AREAS = [
-  'Health & Family Insurance',
-  'Motor / Car / Fleet Insurance',
-  'Commercial, Fire & Factory Insurance',
-  'Marine, Engineering & Liability',
-  'Complimentary Policy Review / Audit',
-  'Claim Support & Guidance',
 ];
 
 export const ABOUT_HIGHLIGHTS = [

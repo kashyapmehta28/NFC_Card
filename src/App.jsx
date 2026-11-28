@@ -12,7 +12,7 @@ import BottomBar from './components/BottomBar';
 import ShareModal from './components/ShareModal';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('tab-consult');
+  const [activeTab, setActiveTab] = useState('tab-qr');
   const [isShareOpen, setIsShareOpen] = useState(false);
   const [toastMsg, setToastMsg] = useState('');
   const qrCanvasRef = useRef(null);

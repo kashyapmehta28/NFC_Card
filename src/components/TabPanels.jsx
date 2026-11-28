@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import {
   ABOUT_HIGHLIGHTS,
-  CONSULT_AREAS,
   COVERAGE_AREAS,
   IMPACT_STATS,
   SERVICE_CATEGORIES,
@@ -16,33 +15,8 @@ export default function TabPanels({
   onDownloadQr,
   showToast,
 }) {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [phone, setPhone] = useState('');
-  const [area, setArea] = useState(CONSULT_AREAS[0]);
   const [forwardPhone, setForwardPhone] = useState('');
   const [openServiceId, setOpenServiceId] = useState(SERVICE_CATEGORIES[0].id);
-
-  const handleConsultSubmit = (e) => {
-    e.preventDefault();
-    const message = [
-      `Hello Kashyap ji,`,
-      `I would like to book a consultation via your Digital Card.`,
-      `Name: ${name.trim()}`,
-      `Mobile: ${phone.trim()}`,
-      email.trim() ? `Email: ${email.trim()}` : null,
-      `Interest: ${area}`,
-    ]
-      .filter(Boolean)
-      .join('\n');
-
-    window.open(
-      `https://wa.me/${config.whatsappClean}?text=${encodeURIComponent(message)}`,
-      '_blank',
-      'noopener,noreferrer'
-    );
-    showToast('Opening WhatsApp to send your consultation request...');
-  };
 
   const handleForwardSubmit = (e) => {
     e.preventDefault();
@@ -60,107 +34,6 @@ export default function TabPanels({
 
   return (
     <>
-      {activeTab === 'tab-consult' && (
-        <section className="tab-panel" id="tab-consult">
-          <h2 className="tab-section-title">Book a Consultation</h2>
-          <p className="tab-section-desc">
-            Connect directly with {config.fullName} for unbiased Insurance guidance across Life,
-            Health, Motor &amp; Commercial cover.
-          </p>
-
-          <div className="consultation-card-wrap">
-            <form onSubmit={handleConsultSubmit}>
-              <div className="form-group">
-                <label className="form-label" htmlFor="clientName">Name: *</label>
-                <input
-                  id="clientName"
-                  type="text"
-                  className="form-input"
-                  placeholder="Your Full Name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  required
-                />
-              </div>
-
-              <div className="form-group">
-                <label className="form-label" htmlFor="clientPhone">Mobile No: *</label>
-                <input
-                  id="clientPhone"
-                  type="tel"
-                  className="form-input"
-                  placeholder="+91 98925 79563"
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  required
-                />
-              </div>
-
-              <div className="form-group">
-                <label className="form-label" htmlFor="clientEmail">Email ID:</label>
-                <input
-                  id="clientEmail"
-                  type="email"
-                  className="form-input"
-                  placeholder="name@company.com"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-              </div>
-
-              <div className="form-group">
-                <label className="form-label" htmlFor="consultingArea">Insurance Requirement:</label>
-                <select
-                  id="consultingArea"
-                  className="form-select"
-                  value={area}
-                  onChange={(e) => setArea(e.target.value)}
-                >
-                  {CONSULT_AREAS.map((item) => (
-                    <option key={item} value={item}>{item}</option>
-                  ))}
-                </select>
-              </div>
-
-              <button type="submit" className="btn-form-submit">
-                <i className="ri-whatsapp-fill" /> Send Consultation Request
-              </button>
-            </form>
-          </div>
-
-          <div className="contact-quick-strip">
-            <p>
-              <strong>Primary:</strong>{' '}
-              <a href={`tel:${config.phoneInternational}`}>{config.phoneDisplay}</a>
-            </p>
-            <p>
-              <strong>Alternate:</strong>{' '}
-              <a href={`tel:${config.secondaryPhoneInternational}`}>{config.secondaryPhoneDisplay}</a>
-            </p>
-            <p>
-              <strong>Email:</strong> <a href={`mailto:${config.email}`}>{config.email}</a>
-            </p>
-            <p>
-              <strong>Website:</strong>{' '}
-              <a href={config.companyWebsite} target="_blank" rel="noopener noreferrer">
-                securewithmehta.com
-              </a>
-            </p>
-            <p>
-              <strong>Instagram:</strong>{' '}
-              <a href={config.instagramUrl} target="_blank" rel="noopener noreferrer">
-                {config.instagramHandle}
-              </a>
-            </p>
-            <p>
-              <strong>Hours:</strong> <span>{config.workingHours}</span>
-            </p>
-            <p>
-              <strong>Location:</strong> <span>{config.addressDisplay}</span>
-            </p>
-          </div>
-        </section>
-      )}
 
       {/* Always keep QR canvas mounted (hidden when inactive) so Visiting Card export always has it */}
       <section
